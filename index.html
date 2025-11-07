@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Achievement Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="login-container">
+    <h1>Achievement Management System</h1>
+    <form id="loginForm">
+      <label>Username</label>
+      <input type="text" id="username" placeholder="Enter username" required />
+      <label>Password</label>
+      <input type="password" id="password" placeholder="Enter password" required />
+      <label>Role</label>
+      <select id="role" required>
+        <option value="">Select Role</option>
+        <option value="admin">Admin</option>
+        <option value="teacher">Teacher</option>
+        <option value="student">Student</option>
+      </select>
+      <button type="submit">Login</button>
+    </form>
+
+    <div class="divider">OR</div>
+    <h3>Demo Login</h3>
+    <div class="demo-buttons">
+      <button onclick="demoLogin('admin')">Admin Demo</button>
+      <button onclick="demoLogin('teacher')">Teacher Demo</button>
+      <button onclick="demoLogin('student')">Student Demo</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

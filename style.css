@@ -1,0 +1,118 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #fafafa;
+  color: #333;
+}
+
+.navbar {
+  background: #2b3a55;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+}
+
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: 500;
+}
+
+.navbar nav a.active,
+.navbar nav a:hover {
+  text-decoration: underline;
+}
+
+.logout-btn {
+  background: #ef5350;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.content {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.section {
+  margin-bottom: 60px;
+}
+
+.section h2 {
+  margin-bottom: 20px;
+  border-left: 5px solid #2b3a55;
+  padding-left: 10px;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.achievement-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.achievement-card:hover {
+  transform: translateY(-5px);
+}
+
+.achievement-card.gold {
+  border: 2px solid gold;
+  background: #fff8e1;
+}
+
+.achievement-card h3 {
+  margin: 10px 0 5px;
+}
+
+.achievement-card p {
+  margin: 4px 0;
+  color: #555;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  background: #2b3a55;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #1e283f;
+}
+
+footer.footer {
+  text-align: center;
+  padding: 20px;
+  background: #2b3a55;
+  color: white;
+  margin-top: 40px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+}
+
+input[type="text"] {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
